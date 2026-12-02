@@ -1,0 +1,5 @@
+INFO: Application started
+WARNING: High memory detected
+ERROR: Database connection failed
+INFO: User logged in
+ERROR: Timeout while fetching API
